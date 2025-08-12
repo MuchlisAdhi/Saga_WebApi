@@ -1,0 +1,15 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!-- https://go.microsoft.com/fwlink/?LinkID=208121. -->
+<Project>
+  <PropertyGroup>
+    <TimeStampOfAssociatedLegacyPublishXmlFile />
+    <EncryptedPassword />
+    <History>True|2025-07-08T03:57:40.2280337Z||;True|2025-07-08T10:25:52.4346203+07:00||;True|2025-07-08T10:24:19.1175288+07:00||;True|2025-07-08T10:10:34.4184771+07:00||;True|2025-07-07T09:40:21.3253933+07:00||;False|2025-07-07T09:38:01.2136851+07:00||;</History>
+    <LastFailureDetails />
+  </PropertyGroup>
+  <ItemGroup>
+    <DestinationConnectionStrings Include="DefaultConnection">
+      <Value>Host=localhost%3bPort=5432%3bDatabase=SagaERP%3bUsername=postgres%3bPassword=sidoagung</Value>
+    </DestinationConnectionStrings>
+  </ItemGroup>
+</Project>

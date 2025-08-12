@@ -1,0 +1,495 @@
+﻿@using Saga.DomainShared.Models;
+@using Saga.Domain.Enums;
+@model Saga.DomainShared.Models.EmailNotifModel
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>@Model.GetPermitCategoryName() Rejected</title>
+
+    <style type="text/css">
+        body, p, h1, h2, h3, h4, h5, h6, table, td, div {
+            margin: 0;
+            padding: 0;
+            font-family: Arial, Helvetica, sans-serif;
+            line-height: 1.6;
+        }
+
+        body {
+            background-color: #f5f5f5;
+            margin: 0;
+            padding: 0;
+            -webkit-text-size-adjust: none;
+            -ms-text-size-adjust: none;
+        }
+
+        table {
+            border-spacing: 0;
+            border-collapse: collapse;
+            mso-table-lspace: 0pt;
+            mso-table-rspace: 0pt;
+        }
+
+        td {
+            padding: 0;
+        }
+
+        img {
+            border: 0;
+            display: block;
+            line-height: 100%;
+        }
+
+        .wrapper {
+            width: 100%;
+            table-layout: fixed;
+            background-color: #f5f5f5;
+            padding: 40px 0;
+        }
+
+        .main {
+            width: 100%;
+            max-width: 600px;
+            background-color: #ffffff;
+            border-radius: 8px;
+            overflow: hidden;
+            margin: 0 auto;
+            box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+        }
+
+        .header {
+            padding: 20px;
+            background-color: #ff6f1e;
+            border-bottom: 1px solid #eeeeee;
+        }
+
+        .content {
+            padding: 40px 30px;
+            background-color: #ffffff;
+            text-align: center;
+        }
+
+        .footer {
+            padding: 30px;
+            background-color: #f8f8f8;
+            border-top: 1px solid #eeeeee;
+            text-align: center;
+        }
+
+        .button {
+            display: inline-block;
+            padding: 14px 30px;
+            background-color: #ff6f1e;
+            color: #ffffff !important;
+            text-decoration: none;
+            font-weight: bold;
+            border-radius: 6px;
+            margin: 25px 0;
+            font-size: 16px;
+            mso-line-height-rule: exactly;
+            line-height: 20px;
+        }
+
+        .text-content {
+            margin: 0;
+            font-size: 16px;
+            line-height: 21px;
+            margin-bottom: 5px;
+        }
+
+        .social-icons {
+            margin-bottom: 20px;
+        }
+
+            .social-icons a {
+                display: inline-block;
+                margin: 0 8px;
+                text-decoration: none;
+            }
+
+        .contact-info {
+            text-align: center;
+            margin-bottom: 5px;
+            font-size: 13px;
+            color: #666666;
+        }
+
+            .contact-info a {
+                color: #666666;
+                text-decoration: none;
+            }
+
+        h1 {
+            color: #333333;
+            font-size: 24px;
+            margin-bottom: 20px;
+        }
+
+        p {
+            color: #333333;
+            margin-bottom: 15px;
+            font-size: 16px;
+            text-align: left;
+        }
+
+        .logo {
+            max-width: 180px;
+            height: auto;
+            margin: 0 auto;
+        }
+
+        @@media screen and (max-width: 600px) {
+        .main
+        {
+            width: 100% !important;
+            max-width: 100% !important;
+            border-radius: 0;
+        }
+
+        .wrapper {
+            padding: 10px 0;
+        }
+
+        .header, .content, .footer {
+            padding: 20px 15px;
+        }
+
+        .button {
+            padding: 12px 25px;
+            font-size: 15px;
+        }
+
+        h1 {
+            font-size: 22px;
+        }
+
+        p {
+            font-size: 15px;
+        }
+
+        }
+    </style>
+</head>
+<body>
+    <div class="wrapper">
+        <table class="main" width="100%" cellspacing="0" cellpadding="0">
+
+            <!-- Header Section -->
+            <tr>
+                <td class="header">
+                    <table width="100%" cellspacing="0" cellpadding="0">
+                        <tr>
+                            <td align="center" style="padding-top: 10px;">
+                                <span class="logo">
+                                    <svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" width="186.078" height="37.4208" version="1.1" style="shape-rendering:geometricPrecision; text-rendering:geometricPrecision; image-rendering:optimizeQuality; fill-rule:evenodd; clip-rule:evenodd"
+                                         viewBox="0 0 11562 2515"
+                                         xmlns:xlink="http://www.w3.org/1999/xlink">
+                                    <defs>
+                                    <font id="FontID0" horiz-adv-x="507" font-variant="normal" style="fill-rule:nonzero" font-style="normal" font-weight="400">
+                                    <font-face font-family="Impact"></font-face>
+                                    <missing-glyph><path d="M0 0z" /></missing-glyph>
+                                    <glyph unicode="U" horiz-adv-x="546"><path d="M508 791l0 -528.835c0,-60 -2,-102.165 -5.83465,-126.331 -4,-24.3307 -15.4961,-49.3307 -34.6614,-74.8346 -19.1732,-25.6693 -44.5039,-45 -75.8346,-58.1654 -31.5039,-13.1654 -68.5039,-19.8346 -111.165,-19.8346 -47.1732,0 -88.8346,7.83465 -124.835,23.5039 -36.1654,15.6614 -63.1654,36 -81,61 -18,25.1654 -28.5039,51.6614 -31.8346,79.4961 -3.16535,27.8346 -4.83465,86.5039 -4.83465,175.669l0 468.331 206 0 0 -593.331c0,-34.5039 1.83465,-56.6693 5.50394,-66.1654 3.66142,-9.66929 11.1654,-14.5039 22.3307,-14.5039 12.6693,0 21,5.33071 24.6693,15.8346 3.66142,10.6693 5.49606,35.6693 5.49606,75l0 583.165 206 0z" /></glyph>
+                                    <glyph unicode="D" horiz-adv-x="552"><path d="M41 791l153.835 0c99.1654,0 166.331,-4.49606 201.331,-13.6693 35,-9.16535 61.6693,-24.1654 79.8346,-45 18.1654,-20.8268 29.6693,-44 34.1654,-69.4961 4.50394,-25.6693 6.83465,-75.8346 6.83465,-150.835l0 -277c0,-71 -3.33071,-118.496 -10,-142.331 -6.66929,-24 -18.3307,-42.8346 -34.8346,-56.3386 -16.6614,-13.4961 -37.1654,-22.8268 -61.6614,-28.3307 -24.3386,-5.33071 -61.1732,-8 -110.339,-8l-259.165 0 0 791zm206 -135l0 -521c29.1654,0 47.1654,6 53.8346,17.8346 6.83465,12 10.1654,44.3307 10.1654,97.1654l0 307.669c0,35.8346 -1.16535,58.8346 -3.33071,69 -2.33858,10.1654 -7.33858,17.4961 -15.5039,22.1654 -8,4.83465 -23,7.16535 -45.1654,7.16535z" /></glyph>
+                                    <glyph unicode="R" horiz-adv-x="538"><path d="M41 791l145.504 0c97,0 162.661,-3.66929 197,-11.1654 34.3307,-7.50394 62.3307,-26.6693 84,-57.5039 21.6614,-30.6614 32.4961,-79.8268 32.4961,-147.165 0,-61.4961 -7.66929,-102.835 -23,-124 -15.1654,-21.1654 -45.3307,-33.8346 -90.3307,-38 40.6614,-10.1654 68.1654,-23.6614 82.1654,-40.6614 14,-16.8346 22.6693,-32.5039 26,-46.6693 3.49606,-14.1654 5.16535,-53.1654 5.16535,-117l0 -208.835 -191 0 0 263.165c0,42.3386 -3.33071,68.5039 -10,78.6693 -6.49606,10.1654 -23.8346,15.1654 -52,15.1654l0 -357 -206 0 0 791zm206 -135l0 -176c23,0 39,3.16535 48.1654,9.50394 9.16535,6.33071 13.8346,27 13.8346,61.8268l0 43.5039c0,25.1654 -4.49606,41.6693 -13.3307,49.4961 -8.83465,7.83465 -25.1654,11.6693 -48.6693,11.6693z" /></glyph>
+                                    <glyph unicode="A" horiz-adv-x="507"><path d="M395.835 791l117.669 -791 -210.173 0 -11 142 -74.3307 0 -11.1654 -142 -212.835 0 104.331 791 297.504 0zm-109.165 -509c-9.66929,89.6693 -20.1654,200.669 -31.1654,333.165 -20.3386,-152 -33.1732,-263 -38.6693,-333.165l69.8346 0z" /></glyph>
+                                    <glyph unicode="O" horiz-adv-x="546"><path d="M510 327.331c0,-79.4961 -1.83465,-135.661 -5.66929,-168.661 -3.66142,-33.1654 -15.3307,-63.3386 -35,-90.6693 -19.6614,-27.3307 -46.3307,-48.3307 -79.8268,-63 -33.5039,-14.6693 -72.5039,-22 -117,-22 -42.3386,0 -80.1732,7 -113.835,20.8346 -33.6693,13.8346 -60.8346,34.4961 -81.1654,62.1654 -20.5039,27.6693 -32.6693,57.8346 -36.6693,90.3307 -3.83465,32.6693 -5.83465,89.6693 -5.83465,171l0 135.339c0,79.4961 1.83465,135.661 5.66929,168.661 3.66142,33.1732 15.3307,63.3386 35,90.6693 19.6614,27.3307 46.3307,48.3307 79.8346,63 33.4961,14.6693 72.4961,22 117,22 42.3307,0 80.1654,-7 113.827,-20.8346 33.6693,-13.8346 60.8346,-34.4961 81.1732,-62.1654 20.4961,-27.6693 32.6614,-57.8346 36.6614,-90.3307 3.83465,-32.6693 5.83465,-89.6693 5.83465,-171l0 -135.339zm-206 259.835c0,36.6693 -2,60.1654 -6,70.5039 -4,10.1654 -12.1654,15.3307 -24.4961,15.3307 -10.5039,0 -18.5039,-4.16535 -24.1732,-12.4961 -5.49606,-8.17323 -8.33071,-32.6693 -8.33071,-73.3386l0 -369.165c0,-45.8346 1.83465,-74.1654 5.50394,-84.8346 3.66142,-10.8346 12.1654,-16.1654 25.4961,-16.1654 13.6693,0 22.5039,6.16535 26.3307,18.5039 3.83465,12.3307 5.66929,41.8268 5.66929,88.3307l0 363.331z" /></glyph>
+                                    <glyph unicode="I" horiz-adv-x="288"><path d="M247 791l0 -791 -206 0 0 791 206 0z" /></glyph>
+                                    <glyph unicode="N" horiz-adv-x="541"><path d="M500 791l0 -791 -180 0 -107 359.669 0 -359.669 -172 0 0 791 172 0 115 -356.165 0 356.165 172 0z" /></glyph>
+                                    <glyph unicode=" " horiz-adv-x="176"></glyph>
+                                    <glyph unicode="S" horiz-adv-x="517"><path d="M476 551l-191 0 0 58.5039c0,27.3307 -2.49606,44.8268 -7.33071,52.3307 -4.83465,7.49606 -12.8346,11.1654 -24.1654,11.1654 -12.3386,0 -21.6693,-5 -28,-15.1654 -6.33858,-10 -9.50394,-25.1654 -9.50394,-45.6693 0,-26.3307 3.66929,-46.1654 10.8346,-59.4961 7,-13.1654 26.3307,-29.3386 58.1654,-48.3386 91.1654,-54.4961 148.669,-99.3307 172.331,-134.165 23.8346,-34.8346 35.6693,-91 35.6693,-168.331 0,-56.3307 -6.66929,-97.8346 -19.8346,-124.669 -13.1654,-26.6614 -38.4961,-49 -76.3307,-67 -37.6693,-18.1654 -81.5039,-27.1654 -131.669,-27.1654 -55,0 -101.835,10.4961 -140.835,31.3307 -38.8268,20.8346 -64.1654,47.3386 -76.3307,79.5039 -12,32.3307 -18,78.1654 -18,137.331l0 51.8346 191 0 0 -96.1654c0,-29.6693 2.66929,-48.6693 8,-57.1654 5.33071,-8.50394 14.8346,-12.6693 28.5039,-12.6693 13.6614,0 23.8268,5.33071 30.4961,16.1654 6.66929,10.6693 10,26.6693 10,47.6693 0,46.4961 -6.33071,77 -19,91.1654 -13.1654,14.3307 -45.1654,38.3307 -96.1654,72 -51,33.8346 -84.6693,58.5039 -101.331,73.8346 -16.5039,15.3307 -30.3386,36.4961 -41.1732,63.4961 -10.8268,27 -16.3307,61.5039 -16.3307,103.504 0,60.4961 7.66929,104.835 23.1654,132.835 15.5039,28 40.3386,49.8346 74.8346,65.6614 34.5039,15.8346 76,23.6693 124.835,23.6693 53.3307,0 98.6693,-8.66929 136.331,-25.8346 37.5039,-17.3307 62.3386,-39 74.5039,-65.3307 12.1654,-26.1654 18.3307,-70.6693 18.3307,-133.504l0 -31.3307z" /></glyph>
+                                    <glyph unicode="P" horiz-adv-x="502"><path d="M41 791l207.165 0c56,0 99,-4.33071 129.165,-13.1654 30,-8.83465 52.6693,-21.5039 67.8346,-38 15.1654,-16.6693 25.3386,-36.8346 30.8346,-60.3307 5.33071,-23.6693 8,-60.1732 8,-109.669l0 -68.8346c0,-50.3307 -5.16535,-87.1654 -15.6693,-110.165 -10.3307,-23.1654 -29.4961,-41 -57.1654,-53.3307 -27.8346,-12.3386 -64.1654,-18.5039 -109,-18.5039l-55.1654 0 0 -319 -206 0 0 791zm206 -135l0 -201.496c5.83465,-0.338583 10.8346,-0.503937 15,-0.503937 18.8346,0 31.8346,4.66929 39.1654,14 7.16535,9.16535 10.8346,28.5039 10.8346,57.8346l0 65.1654c0,27 -4.16535,44.6693 -12.6693,52.8346 -8.33071,8.16535 -25.8268,12.1654 -52.3307,12.1654z" /></glyph>
+                                    <glyph unicode="G" horiz-adv-x="551"><path d="M512 499l-206 0 0 71.8346c0,45.3307 -1.83465,73.6693 -5.66929,85 -3.82677,11.4961 -13,17.1654 -27.3307,17.1654 -12.3307,0 -20.8346,-4.83465 -25.3307,-14.6693 -4.50394,-9.66142 -6.66929,-34.8268 -6.66929,-75.1654l0 -379.331c0,-35.3307 2.16535,-58.8346 6.66929,-70 4.49606,-11.1654 13.3307,-16.8346 26.6614,-16.8346 14.6693,0 24.5039,6.33071 29.8346,19 5.16535,12.6693 7.83465,37.5039 7.83465,74.3307l0 93.6693 -40 0 0 120 240 0 0 -424 -129.496 0 -19 56.6693c-14,-24.5039 -31.6693,-42.8346 -52.8346,-55.1654 -21.3386,-12.3386 -46.5039,-18.5039 -75.3386,-18.5039 -34.4961,0 -66.6614,8.33071 -96.8268,25.1654 -30,16.8346 -52.8346,37.5039 -68.3386,62.3386 -15.6614,24.6614 -25.3307,50.6614 -29.3307,77.8268 -3.83465,27.1732 -5.83465,68 -5.83465,122.339l0 235c0,75.4961 4,130.331 12.1654,164.496 8.16535,34.3386 31.5039,65.6693 70,94.1654 38.5039,28.5039 88.3386,42.6693 149.504,42.6693 60.1654,0 110,-12.3307 149.661,-37.1654 39.6693,-24.8346 65.6693,-54.1654 77.6693,-88.1654 12,-34.1654 18,-83.5039 18,-148.504l0 -34.1654z" /></glyph>
+                                            </font>
+                                    <style type="text/css">
+                                        @@font -face {
+                                            font-family: "Impact";
+                                            src: url("#FontID0") format(svg)
+                                        }
+
+                                        .fil0 {
+                                            fill: #FEFEFE
+                                        }
+
+                                        .fnt0 {
+                                            font-weight: normal;
+                                            font-size: 1164.63px;
+                                            font-family: 'Impact'
+                                        }
+                                    </style>
+                                        </defs>
+                                    <g id="Layer_x0020_1">
+                                    <metadata id="CorelCorpID_0Corel-Layer" />
+                                    <g id="_432667552">
+                                    <path class="fil0" d="M380 875l0 0zm0 0c6,-24 53,-94 68,-117 201,-298 580,-600 931,-654 154,-24 266,-14 407,39 46,18 135,70 173,105l49 49c56,57 78,96 112,165 103,206 98,506 58,723 -24,125 -81,310 -138,421 -73,141 -126,221 -228,337 -76,86 -224,181 -330,229 -235,105 -542,82 -769,-27 -55,-26 -123,-69 -170,-106 -167,-134 -278,-285 -311,-537 -22,-171 45,-374 150,-499 207,-244 608,-317 896,-172 63,31 184,128 171,197 -9,52 -105,20 -122,2 -14,-15 -11,-72 -82,-109 -99,-51 -220,-14 -252,77 -42,120 57,199 166,194 56,-2 94,-48 137,1 14,16 18,49 9,76 -19,56 -99,108 -150,133 -53,25 -79,29 -116,74 -37,45 -18,100 18,130 55,46 88,9 154,24 9,42 -10,60 30,97 23,22 59,35 105,27 132,-24 102,-107 96,-165 -21,-191 95,-294 294,-213 18,7 188,103 130,-43 -38,-95 -165,-165 -194,-227 -21,-43 -10,-80 -6,-128 3,-43 15,-91 -10,-116 -16,-18 -77,-33 -111,-33 1,-53 27,-44 12,-110 -55,-13 -67,18 -127,18 -46,-97 -20,-259 -157,-169 -15,10 -27,25 -53,15 -25,-9 -46,-68 -65,-90 -82,-95 -271,-51 -284,77 -5,50 18,90 34,120 -127,3 -379,94 -494,169 -15,9 -14,12 -31,16zm-380 617c0,162 46,363 131,503 17,29 30,51 49,78 51,76 46,58 87,103l101 95c64,53 170,112 244,142 261,105 481,131 762,67 29,-7 44,-13 67,-20 163,-49 311,-131 440,-240 19,-16 26,-20 43,-38 41,-41 26,-14 64,-63l63 -69c116,-133 212,-328 265,-496 132,-414 166,-950 -156,-1283 -12,-13 -13,-17 -23,-29l-125 -99c-198,-127 -412,-167 -648,-130 -58,9 -172,38 -224,59 -220,87 -362,169 -540,314l-74 64c-12,11 -16,11 -29,23 -32,29 -61,61 -92,92 -17,17 -30,28 -45,47 -95,124 -105,108 -200,278 -95,170 -160,404 -160,602z" />
+                                    <text x="2684" y="1721" class="fil0 fnt0">SIDO AGUNG </text>
+                                    <text x="8456" y="1721" class="fil0 fnt0">GROUP</text>
+                                            </g>
+                                        </g>
+                                    </svg>
+                                </span>
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+
+            <!-- Body Section -->
+            <tr>
+                <td class="content">
+                    <table width="100%" cellspacing="0" cellpadding="0">
+
+                        <tr>
+                            <td>
+                                <h1>@Model.GetPermitCategoryName() Rejected</h1>
+                                <p>Hello, @Model.EmployeeName</p>
+                                <p>We regret to inform you that your @Model.GetPermitCategoryName().ToLower() has been <strong style="color: #dc3545;">@Enum.GetName(typeof(ApprovalStatus), Model.ApprovalStatus).ToUpper()</strong>. After careful review, our team has determined that the submission does not meet the required criteria for approval.</p>
+                            </td>
+                        </tr>
+
+                        <tr>
+                            <td>
+                                <table width="100%" cellspacing="0" cellpadding="0" style="background-color: #f8f8f8; margin-bottom:15px; border-radius: 6px;">
+                                    <tr>
+                                        <td width="30%" valign="top" style="padding: 16px; font-weight: bold" ;>
+                                            <p class="text-content">Number</p>
+
+                                            @if (Model.ApprovalCategory != ApprovalCategory.LeavePermit)
+                                            {
+                                                <p class="text-content">Date</p>
+                                            }
+
+                                            @if (Model.ApprovalCategory == ApprovalCategory.EarlyOutPermit)
+                                            {
+                                                <p class="text-content">Time Out</p>
+                                            }
+                                            else if (Model.ApprovalCategory == ApprovalCategory.LatePermit)
+                                            {
+                                                <p class="text-content">Time In</p>
+                                            }
+                                            else if (Model.ApprovalCategory == ApprovalCategory.LeavePermit)
+                                            {
+                                                <p class="text-content">Leave Category</p>
+                                                <p class="text-content">From Date</p>
+                                                <p class="text-content">End Date</p>
+                                                <p class="text-content">Duration</p>
+                                            }
+                                            else if (Model.ApprovalCategory == ApprovalCategory.OutPermit)
+                                            {
+                                                <p class="text-content">Out Permit</p>
+                                                <p class="text-content">Back to Work</p>
+                                            }
+                                            else if (Model.ApprovalCategory == ApprovalCategory.OvertimeLetter)
+                                            {
+                                                <p class="text-content">OT In</p>
+                                                <p class="text-content">OT Out</p>
+                                            }
+
+                                            <p class="text-content">Status</p>
+                                            <p class="text-content">Description</p>
+                                        </td>
+                                        <td width="70%" valign="top" style="padding: 16px;">
+                                            <p class="text-content">
+                                                : <span style="color: #ff6f1e;">@Model.Number</span>
+                                            </p>
+                                            @if (Model.ApprovalCategory != ApprovalCategory.LeavePermit)
+                                            {
+                                                <p class="text-content">
+                                                    : @String.Format("{0:dd MMMM yyyy}", Model.DateSubmission)
+                                                </p>
+                                            }
+
+                                            @if (Model.ApprovalCategory == ApprovalCategory.EarlyOutPermit)
+                                            {
+                                                <p class="text-content">
+                                                    : @String.Format("{0:HH:mm}", Model.EarlyOutTimeOut) WIB
+                                                </p>
+                                            }
+                                            else if (Model.ApprovalCategory == ApprovalCategory.LatePermit)
+                                            {
+                                                <p class="text-content">
+                                                    : @String.Format("{0:HH:mm}", Model.LatePermitTimeIn) WIB
+                                                </p>
+                                            }
+                                            else if (Model.ApprovalCategory == ApprovalCategory.LeavePermit)
+                                            {
+                                                <p class="text-content">
+                                                    : @Model.LeaveCategory
+                                                </p>
+
+                                                <p class="text-content">
+                                                    : @String.Format("{0:dd MMMM yyyy}", Model.LeaveFromDate)
+                                                </p>
+
+                                                <p class="text-content">
+                                                    : @String.Format("{0:dd MMMM yyyy}", Model.LeaveEndDate)
+                                                </p>
+
+                                                <p class="text-content">
+                                                    : @Model.LeaveDuration.ToString() Day(s)
+                                                </p>
+                                            }
+                                            else if (Model.ApprovalCategory == ApprovalCategory.OutPermit)
+                                            {
+                                                <p class="text-content">
+                                                    : @String.Format("{0:HH:mm}", Model.OutPermit) WIB
+                                                </p>
+
+                                                <p class="text-content">
+                                                    : @String.Format("{0:HH:mm}", Model.BackToWork) WIB
+                                                </p>
+                                            }
+                                            else if (Model.ApprovalCategory == ApprovalCategory.OvertimeLetter)
+                                            {
+                                                <p class="text-content">
+                                                    : @String.Format("{0:HH:mm}", Model.OvertimeIn) WIB
+                                                </p>
+                                                <p class="text-content">
+                                                    : @String.Format("{0:HH:mm}", Model.OvertimeOut) WIB
+                                                </p>
+                                            }
+                                            
+                                            <p class="text-content">
+                                                : <span style="color: #dc3545;">@Enum.GetName(typeof(ApprovalStatus), Model.ApprovalStatus)</span>
+                                            </p>
+                                            <p class="text-content">
+                                                : @Model.Description
+                                            </p>
+                                        </td>
+                                    </tr>
+                                </table>
+                            </td>
+                        </tr>
+
+                        <tr>
+                            <td>
+                                <table width="100%" cellspacing="0" cellpadding="0" style="background-color: #f8d7da; margin-bottom: 15px; border-radius: 6px;">
+                                    <tr>
+                                        <td valign="top" style="padding: 16px;">
+                                            <p style="font-size: 16px; margin-bottom: 10px;"><strong>Reason for Rejection:</strong></p>
+                                            <p style="font-size: 14px; line-height: 1.5; margin-bottom: 0;">@Model.RejectReason.</p>
+                                        </td>
+                                    </tr>
+                                </table>
+                            </td>
+                        </tr>
+
+                        <tr>
+                            <td>
+                                <p>If you believe this rejection was made in error or if you need further clarification, please contact the HR Department using the information below. Our team is available to assist you with the resubmission process.</p>
+
+                                <a href="@Model.NewPermitLink" target="_blank" class="button">Start New Submission</a>
+
+                                <p>We appreciate your understanding in this matter.</p>
+                                <p>Thank you, </p>
+                                <p style="margin-bottom: 5px;"><strong>HR Department</strong><br>Sido Agung Group</p>
+                            </td>
+                        </tr>
+
+                    </table>
+                </td>
+            </tr>
+
+            <!-- Footer Section -->
+            <tr>
+                <td class="footer">
+
+                    <!-- Social Media Icons -->
+                    <table cellpadding="0" cellspacing="0" border="0" style="margin: 0 auto 15px auto;">
+                        <tr>
+                            <td align="center" style="padding: 0 10px;">
+                                <a href="https://facebook.com" target="_blank">
+                                    <span class="social-icon">
+                                        <svg width="32" height="32" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                            <path d="M17.5 0H2.5C1.12125 0 0 1.12125 0 2.5V17.5C0 18.8787 1.12125 20 2.5 20H17.5C18.8787 20 20 18.8787 20 17.5V2.5C20 1.12125 18.8787 0 17.5 0Z" fill="#1976D2" />
+                                            <path d="M16.875 10H13.75V7.5C13.75 6.81 14.31 6.875 15 6.875H16.25V3.75H13.75C11.6788 3.75 10 5.42875 10 7.5V10H7.5V13.125H10V20H13.75V13.125H15.625L16.875 10Z" fill="#FAFAFA" />
+                                        </svg>
+                                    </span>
+                                </a>
+                            </td>
+                            <td align="center" style="padding: 0 10px;">
+                                <a href="https://twitter.com" target="_blank">
+                                    <span class="social-icon">
+                                        <svg width="32" height="32" viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                            <g clip-path="url(#clip0)">
+                                                <path d="M28 5.26806C26.9587 5.7205 25.8492 6.0204 24.6925 6.16601C25.8825 5.46221 26.7908 4.35625 27.2178 3.02319C26.1083 3.67845 24.8832 4.14129 23.5777 4.39958C22.5242 3.28842 21.0227 2.60022 19.3847 2.60022C16.2067 2.60022 13.6482 5.15539 13.6482 8.2878C13.6482 8.73851 13.6867 9.17188 13.7812 9.58445C9.009 9.3539 4.78625 7.08823 1.9495 3.63685C1.45425 4.48799 1.16375 5.46221 1.16375 6.51097C1.16375 8.48022 2.1875 10.2258 3.7135 11.2365C2.79125 11.2191 1.8865 10.9539 1.12 10.5361C1.12 10.5535 1.12 10.576 1.12 10.5985C1.12 13.3617 3.10975 15.6569 5.719 16.1856C5.25175 16.3121 4.7425 16.3728 4.214 16.3728C3.8465 16.3728 3.4755 16.352 3.12725 16.2757C3.871 18.5275 5.9815 20.183 8.491 20.2368C6.538 21.7501 4.05825 22.6619 1.37375 22.6619C0.903 22.6619 0.4515 22.6411 0 22.5839C2.54275 24.2082 5.55625 25.1356 8.806 25.1356C19.369 25.1356 25.144 16.4681 25.144 8.9552C25.144 8.70384 25.1352 8.46115 25.123 8.2202C26.2622 7.41932 27.2195 6.4191 28 5.26806Z" fill="#03A9F4" />
+                                            </g>
+                                            <defs>
+                                                <clipPath id="clip0">
+                                                    <rect width="28" height="27.7358" fill="white" />
+                                                </clipPath>
+                                            </defs>
+                                        </svg>
+                                    </span>
+                                </a>
+                            </td>
+                            <td align="center" style="padding: 0 10px;">
+                                <a href="https://instagram.com" target="_blank">
+                                    <span class="social-icon">
+                                        <svg width="32" height="32" viewBox="0 0 18 18" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                            <path d="M12.375 0H5.625C2.51888 0 0 2.51888 0 5.625V12.375C0 15.4811 2.51888 18 5.625 18H12.375C15.4811 18 18 15.4811 18 12.375V5.625C18 2.51888 15.4811 0 12.375 0ZM16.3125 12.375C16.3125 14.5463 14.5463 16.3125 12.375 16.3125H5.625C3.45375 16.3125 1.6875 14.5463 1.6875 12.375V5.625C1.6875 3.45375 3.45375 1.6875 5.625 1.6875H12.375C14.5463 1.6875 16.3125 3.45375 16.3125 5.625V12.375Z" fill="url(#paint0_linear)" />
+                                            <path d="M9 4.5C6.51487 4.5 4.5 6.51487 4.5 9C4.5 11.4851 6.51487 13.5 9 13.5C11.4851 13.5 13.5 11.4851 13.5 9C13.5 6.51487 11.4851 4.5 9 4.5ZM9 11.8125C7.44975 11.8125 6.1875 10.5503 6.1875 9C6.1875 7.44863 7.44975 6.1875 9 6.1875C10.5503 6.1875 11.8125 7.44863 11.8125 9C11.8125 10.5503 10.5503 11.8125 9 11.8125Z" fill="url(#paint1_linear)" />
+                                            <path d="M13.8374 4.76224C14.1686 4.76224 14.437 4.49378 14.437 4.16261C14.437 3.83145 14.1686 3.56299 13.8374 3.56299C13.5063 3.56299 13.2378 3.83145 13.2378 4.16261C13.2378 4.49378 13.5063 4.76224 13.8374 4.76224Z" fill="url(#paint2_linear)" />
+                                            <defs>
+                                                <linearGradient id="paint0_linear" x1="1.64773" y1="16.3524" x2="16.3523" y2="1.64762" gradientUnits="userSpaceOnUse">
+                                                    <stop stop-color="#FFC107" />
+                                                    <stop offset="0.507" stop-color="#F44336" />
+                                                    <stop offset="0.99" stop-color="#9C27B0" />
+                                                </linearGradient>
+                                                <linearGradient id="paint1_linear" x1="5.81811" y1="12.1819" x2="12.1819" y2="5.81811" gradientUnits="userSpaceOnUse">
+                                                    <stop stop-color="#FFC107" />
+                                                    <stop offset="0.507" stop-color="#F44336" />
+                                                    <stop offset="0.99" stop-color="#9C27B0" />
+                                                </linearGradient>
+                                                <linearGradient id="paint2_linear" x1="13.4135" y1="4.58668" x2="14.2614" y2="3.73866" gradientUnits="userSpaceOnUse">
+                                                    <stop stop-color="#FFC107" />
+                                                    <stop offset="0.507" stop-color="#F44336" />
+                                                    <stop offset="0.99" stop-color="#9C27B0" />
+                                                </linearGradient>
+                                            </defs>
+                                        </svg>
+                                    </span>
+                                </a>
+                            </td>
+                            <td align="center" style="padding: 0 10px;">
+                                <a href="https://linkedin.com" target="_blank">
+                                    <span class="social-icon">
+                                        <svg width="32" height="32" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                            <g clip-path="url(#clip0_1793_10)">
+                                                <path d="M16.4227 19.6592C12.1545 20.1146 7.85001 20.1146 3.58182 19.6592C2.75298 19.5717 1.97918 19.2027 1.38942 18.6138C0.799671 18.0249 0.429601 17.2516 0.340911 16.4228C-0.114451 12.1547 -0.114451 7.85013 0.340911 3.58194C0.428438 2.7531 0.797422 1.9793 1.38635 1.38955C1.97527 0.799793 2.74855 0.429724 3.57727 0.341033C7.84547 -0.114329 12.15 -0.114329 16.4182 0.341033C17.247 0.42856 18.0208 0.797544 18.6106 1.38647C19.2003 1.9754 19.5704 2.74868 19.6591 3.5774C20.1145 7.84559 20.1145 12.1501 19.6591 16.4183C19.5716 17.2471 19.2026 18.0209 18.6137 18.6107C18.0247 19.2005 17.2514 19.5705 16.4227 19.6592V19.6592Z" fill="#0B66C3" />
+                                                <path d="M7.20456 5.45455C7.20456 5.79167 7.10459 6.12123 6.9173 6.40154C6.73 6.68185 6.46378 6.90033 6.15232 7.02934C5.84085 7.15835 5.49813 7.19211 5.16748 7.12634C4.83683 7.06057 4.53311 6.89823 4.29472 6.65984C4.05634 6.42146 3.89399 6.11774 3.82822 5.78709C3.76245 5.45644 3.79621 5.11371 3.92522 4.80224C4.05424 4.49078 4.27271 4.22457 4.55302 4.03727C4.83333 3.84997 5.16289 3.75 5.50002 3.75C5.95209 3.75 6.38565 3.92959 6.70531 4.24925C7.02498 4.56891 7.20456 5.00247 7.20456 5.45455Z" fill="white" />
+                                                <path d="M6.81819 8.29529V15.826C6.81849 15.8815 6.8078 15.9366 6.78675 15.988C6.7657 16.0394 6.73469 16.0862 6.69551 16.1255C6.65633 16.1649 6.60976 16.1962 6.55846 16.2175C6.50716 16.2389 6.45215 16.2498 6.3966 16.2498H4.60001C4.54445 16.25 4.48941 16.2391 4.43806 16.218C4.3867 16.1968 4.34004 16.1656 4.30076 16.1264C4.26147 16.0871 4.23034 16.0404 4.20915 15.9891C4.18796 15.9377 4.17713 15.8827 4.17728 15.8271V8.29529C4.17728 8.18317 4.22182 8.07565 4.30109 7.99637C4.38037 7.9171 4.48789 7.87256 4.60001 7.87256H6.3966C6.50851 7.87286 6.61574 7.91753 6.69478 7.99677C6.77381 8.07602 6.81819 8.18337 6.81819 8.29529V8.29529Z" fill="white" />
+                                                <path d="M16.2091 12.2157V15.8612C16.2093 15.9123 16.1993 15.9629 16.1798 16.0101C16.1603 16.0573 16.1317 16.1002 16.0956 16.1363C16.0595 16.1725 16.0166 16.2011 15.9694 16.2206C15.9221 16.24 15.8715 16.25 15.8205 16.2498H13.8886C13.8376 16.25 13.787 16.24 13.7397 16.2206C13.6925 16.2011 13.6496 16.1725 13.6135 16.1363C13.5774 16.1002 13.5488 16.0573 13.5293 16.0101C13.5098 15.9629 13.4999 15.9123 13.5 15.8612V12.3282C13.5 11.801 13.6546 10.0191 12.1216 10.0191C10.9341 10.0191 10.6921 11.2385 10.6443 11.7862V15.8612C10.6443 15.9633 10.6042 16.0613 10.5325 16.134C10.4609 16.2067 10.3635 16.2483 10.2614 16.2498H8.39547C8.34448 16.2498 8.294 16.2398 8.24691 16.2202C8.19983 16.2007 8.15706 16.172 8.12106 16.1359C8.08506 16.0998 8.05654 16.057 8.03714 16.0098C8.01773 15.9627 8.00782 15.9122 8.00797 15.8612V8.26233C8.00782 8.21135 8.01773 8.16084 8.03714 8.11369C8.05654 8.06655 8.08506 8.0237 8.12106 7.98759C8.15706 7.95149 8.19983 7.92284 8.24691 7.9033C8.294 7.88375 8.34448 7.87369 8.39547 7.8737H10.2614C10.3644 7.8737 10.4633 7.91464 10.5362 7.98752C10.6091 8.06041 10.65 8.15926 10.65 8.26233V8.91915C11.0909 8.25779 11.7443 7.74756 13.1386 7.74756C16.2273 7.74756 16.2091 10.6316 16.2091 12.2157V12.2157Z" fill="white" />
+                                            </g>
+                                            <defs>
+                                                <clipPath id="clip0_1793_10">
+                                                    <rect width="20" height="20" fill="white" />
+                                                </clipPath>
+                                            </defs>
+                                        </svg>
+
+                                    </span>
+                                </a>
+                            </td>
+                        </tr>
+                    </table>
+
+                    <!-- Company Contact Information -->
+                    <p class="contact-info">
+                        @Model.CompanyName| @Model.CompanyAddress @Model.CompanyPostalCode
+                    </p>
+                    <p class="contact-info" style="margin-bottom: 10px;">
+                        Phone: @Model.CompanyPhoneNumber | Email: <a href="#" style="color: #ff6f1e; text-decoration: underline;">@Model.CompanyEmail</a>
+                    </p>
+                    <p class="contact-info" style="margin-bottom: 0; font-size: 12px; color: #999999;">
+                        Copyright &copy; 2025 Sido Agung Group - All Rights Reserved.
+                    </p>
+
+                </td>
+            </tr>
+
+        </table>
+    </div>
+</body>
+</html>

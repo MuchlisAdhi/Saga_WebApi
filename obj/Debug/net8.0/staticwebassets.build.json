@@ -1,0 +1,12 @@
+{
+  "Version": 1,
+  "Hash": "TfA0WQqmF9SHwOKSdSZvlcbN27AXmc9Zhq9AIN0UfLc=",
+  "Source": "Saga.WebApi",
+  "BasePath": "_content/Saga.WebApi",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": [],
+  "Endpoints": []
+}

@@ -1,0 +1,1558 @@
+[
+  {
+    "ContainingType": "Saga.WebApi.Controllers.AssetController",
+    "Method": "ChangePhotoProfile",
+    "RelativePath": "wongnormal/Asset/ChangePhotoProfile/{employeekey}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "employeekey",
+        "Type": "System.Guid",
+        "IsRequired": true
+      },
+      {
+        "Name": "photoFile",
+        "Type": "Microsoft.AspNetCore.Http.IFormFile",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "SidoAgung.WebApi.Common.Model.ApiResponse\u00601[[Saga.Domain.Entities.Employees.Employee, Saga.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "Saga.WebApi.Controllers.AssetController",
+    "Method": "DownloadDocument",
+    "RelativePath": "wongnormal/Asset/DownloadDocument/{assetkey}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "assetkey",
+        "Type": "System.Guid",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Saga.WebApi.Controllers.AssetController",
+    "Method": "GetDocuments",
+    "RelativePath": "wongnormal/Asset/GetDocuments",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "page",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "pageSize",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "fileType",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "SidoAgung.WebApi.Common.Model.ApiResponse\u00601[[System.Collections.Generic.List\u00601[[SidoAgung.Saga.Common.Model.DocumentInfo, Saga.WebApi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "Saga.WebApi.Controllers.AssetController",
+    "Method": "GetFileStream",
+    "RelativePath": "wongnormal/Asset/GetFileStream/{assetkey}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "assetkey",
+        "Type": "System.Guid",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "SidoAgung.WebApi.Common.Model.ApiResponse\u00601[[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "Saga.WebApi.Controllers.AssetController",
+    "Method": "UploadDocument",
+    "RelativePath": "wongnormal/Asset/UploadDocument",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "documentFile",
+        "Type": "Microsoft.AspNetCore.Http.IFormFile",
+        "IsRequired": false
+      },
+      {
+        "Name": "description",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "SidoAgung.WebApi.Common.Model.ApiResponse\u00601[[SidoAgung.WebApi.Common.Model.UploadDocumentResponse, Saga.WebApi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "Saga.WebApi.Controllers.AttendanceController",
+    "Method": "GetApprovalTransaction",
+    "RelativePath": "wongnormal/Attendance/GetApprovalTransaction/{approvalkey}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "approvalkey",
+        "Type": "System.Guid",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Saga.WebApi.Controllers.AttendanceController",
+    "Method": "GetCheckListAttendances",
+    "RelativePath": "wongnormal/Attendance/GetCheckListAttendances/{employeekey}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "employeekey",
+        "Type": "System.Guid",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Saga.WebApi.Controllers.AttendanceController",
+    "Method": "GetDetailAttendanceTransaction",
+    "RelativePath": "wongnormal/Attendance/GetDetailAttendanceTransaction/{attendantpointkey}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "attendantpointkey",
+        "Type": "System.Guid",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Saga.WebApi.Controllers.AttendanceController",
+    "Method": "GetEarlyOutPermitDetail",
+    "RelativePath": "wongnormal/Attendance/GetEarlyOutPermitDetail/{earlyoutkey}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "earlyoutkey",
+        "Type": "System.Guid",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Saga.WebApi.Controllers.AttendanceController",
+    "Method": "GetEarlyOuts",
+    "RelativePath": "wongnormal/Attendance/GetEarlyOuts/{employeekey}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "employeekey",
+        "Type": "System.Guid",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Saga.WebApi.Controllers.AttendanceController",
+    "Method": "GetEmployeeAttendance",
+    "RelativePath": "wongnormal/Attendance/GetEmployeeAttendance/{employeekey}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "employeekey",
+        "Type": "System.Guid",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Saga.WebApi.Controllers.AttendanceController",
+    "Method": "GetEmployeeAttendanceDetail",
+    "RelativePath": "wongnormal/Attendance/GetEmployeeAttendanceDetail/{attendantKey}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "attendantKey",
+        "Type": "System.Guid",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Saga.WebApi.Controllers.AttendanceController",
+    "Method": "GetLatePermitDetail",
+    "RelativePath": "wongnormal/Attendance/GetLatePermitDetail/{latepermitkey}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "latepermitkey",
+        "Type": "System.Guid",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Saga.WebApi.Controllers.AttendanceController",
+    "Method": "GetLatePermits",
+    "RelativePath": "wongnormal/Attendance/GetLatePermits/{employeekey}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "employeekey",
+        "Type": "System.Guid",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Saga.WebApi.Controllers.AttendanceController",
+    "Method": "GetLeaveDetail",
+    "RelativePath": "wongnormal/Attendance/GetLeaveDetail/{leavesubmissionkey}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "leavesubmissionkey",
+        "Type": "System.Guid",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Saga.WebApi.Controllers.AttendanceController",
+    "Method": "GetLeaves",
+    "RelativePath": "wongnormal/Attendance/GetLeaves/{employeekey}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "employeekey",
+        "Type": "System.Guid",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Saga.WebApi.Controllers.AttendanceController",
+    "Method": "GetListApprovalStamp",
+    "RelativePath": "wongnormal/Attendance/GetListApprovalStamp/{approvalkey}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "approvalkey",
+        "Type": "System.Guid",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Saga.WebApi.Controllers.AttendanceController",
+    "Method": "GetListAttendanceTransactions",
+    "RelativePath": "wongnormal/Attendance/GetListAttendanceTransactions/{employeekey}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "employeekey",
+        "Type": "System.Guid",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Saga.WebApi.Controllers.AttendanceController",
+    "Method": "GetListAttendanceTransactionsPaging",
+    "RelativePath": "wongnormal/Attendance/GetListAttendanceTransactionsPaging/{employeeKey}/{pageNumber}/{pageSize}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "employeeKey",
+        "Type": "System.Guid",
+        "IsRequired": true
+      },
+      {
+        "Name": "pageNumber",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "pageSize",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Saga.WebApi.Controllers.AttendanceController",
+    "Method": "GetOutPermitDetail",
+    "RelativePath": "wongnormal/Attendance/GetOutPermitDetail/{outpermitkey}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "outpermitkey",
+        "Type": "System.Guid",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Saga.WebApi.Controllers.AttendanceController",
+    "Method": "GetOutPermits",
+    "RelativePath": "wongnormal/Attendance/GetOutPermits/{employeekey}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "employeekey",
+        "Type": "System.Guid",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Saga.WebApi.Controllers.AttendanceController",
+    "Method": "GetOvertimeLetterDetail",
+    "RelativePath": "wongnormal/Attendance/GetOvertimeLetterDetail/{overtimekey}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "overtimekey",
+        "Type": "System.Guid",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Saga.WebApi.Controllers.AttendanceController",
+    "Method": "GetOvertimeLetters",
+    "RelativePath": "wongnormal/Attendance/GetOvertimeLetters/{employeekey}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "employeekey",
+        "Type": "System.Guid",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Saga.WebApi.Controllers.AttendanceController",
+    "Method": "GetScheduleEmployee",
+    "RelativePath": "wongnormal/Attendance/GetScheduleEmployee/{employeeKey}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "employeekey",
+        "Type": "System.Guid",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Saga.WebApi.Controllers.AttendanceController",
+    "Method": "SaveAttendanceTransaction",
+    "RelativePath": "wongnormal/Attendance/SaveAttendanceTransaction",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "attendance",
+        "Type": "Saga.Domain.Dtos.Attendances.AttendancePointAppDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "SidoAgung.WebApi.Common.Model.ApiResponse\u00601[[Saga.Domain.Dtos.Attendances.AttendancePointAppDto, Saga.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "Saga.WebApi.Controllers.AttendanceController",
+    "Method": "SaveEarlyOutPermit",
+    "RelativePath": "wongnormal/Attendance/SaveEarlyOutPermit",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "form",
+        "Type": "Saga.Domain.Dtos.Attendances.EarlyOutPermitDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "SidoAgung.WebApi.Common.Model.ApiResponse\u00601[[Saga.Domain.Dtos.Attendances.EarlyOutPermitDto, Saga.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "Saga.WebApi.Controllers.AttendanceController",
+    "Method": "SaveLatePermit",
+    "RelativePath": "wongnormal/Attendance/SaveLatePermit",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "form",
+        "Type": "Saga.Domain.Dtos.Attendances.LatePermitDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "SidoAgung.WebApi.Common.Model.ApiResponse\u00601[[Saga.Domain.Dtos.Attendances.LatePermitDto, Saga.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "Saga.WebApi.Controllers.AttendanceController",
+    "Method": "SaveLeaveSubmission",
+    "RelativePath": "wongnormal/Attendance/SaveLeaveSubmission",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "form",
+        "Type": "Saga.Domain.Dtos.Attendances.LeaveSubmissionDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "SidoAgung.WebApi.Common.Model.ApiResponse\u00601[[Saga.Domain.Dtos.Attendances.LeaveSubmissionDto, Saga.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "Saga.WebApi.Controllers.AttendanceController",
+    "Method": "SaveOutPermit",
+    "RelativePath": "wongnormal/Attendance/SaveOutPermit",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "form",
+        "Type": "Saga.Domain.Dtos.Attendances.OutPermitDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "SidoAgung.WebApi.Common.Model.ApiResponse\u00601[[Saga.Domain.Dtos.Attendances.OutPermitDto, Saga.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "Saga.WebApi.Controllers.AttendanceController",
+    "Method": "SaveOvertime",
+    "RelativePath": "wongnormal/Attendance/SaveOvertime",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "form",
+        "Type": "Saga.Domain.Dtos.Attendances.OvertimeLetterDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "SidoAgung.WebApi.Common.Model.ApiResponse\u00601[[Saga.Domain.Dtos.Attendances.OvertimeLetterDto, Saga.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "AuthController",
+    "Method": "ChangePassword",
+    "RelativePath": "wongnormal/Auth/ChangePassword",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "dto",
+        "Type": "Saga.Domain.Dtos.WebApi.ChangePasswordDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "AuthController",
+    "Method": "CheckToken",
+    "RelativePath": "wongnormal/Auth/CheckToken/check-token",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "AuthController",
+    "Method": "ForgotPass",
+    "RelativePath": "wongnormal/Auth/ForgotPass",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "AuthController",
+    "Method": "Login",
+    "RelativePath": "wongnormal/Auth/Login",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "dto",
+        "Type": "Saga.Domain.Dtos.WebApi.LoginDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "AuthController",
+    "Method": "Logout",
+    "RelativePath": "wongnormal/Auth/Logout",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Saga.WebApi.Controllers.CommonController",
+    "Method": "GetAttendancePointByKey",
+    "RelativePath": "wongnormal/Common/GetAttendancePointByKey/{attendantPointKey}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "attendantPointKey",
+        "Type": "System.Guid",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "SidoAgung.WebApi.Common.Model.ApiResponse\u00601[[Saga.Domain.Entities.Attendance.AttendancePoint, Saga.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "Saga.WebApi.Controllers.CommonController",
+    "Method": "GetListAttendancePoints",
+    "RelativePath": "wongnormal/Common/GetListAttendancePoints/{companykey}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "companykey",
+        "Type": "System.Guid",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "SidoAgung.WebApi.Common.Model.ApiResponse\u00601[[System.Collections.Generic.List\u00601[[Saga.Domain.Entities.Attendance.AttendancePoint, Saga.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "Saga.WebApi.Controllers.CommonController",
+    "Method": "GetMasterBank",
+    "RelativePath": "wongnormal/Common/GetMasterBank/{bankkey}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "bankkey",
+        "Type": "System.Guid",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "SidoAgung.WebApi.Common.Model.ApiResponse\u00601[[Saga.Domain.Entities.Organizations.Bank, Saga.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "Saga.WebApi.Controllers.CommonController",
+    "Method": "GetMasterBranch",
+    "RelativePath": "wongnormal/Common/GetMasterBranch/{branchkey}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "branchkey",
+        "Type": "System.Guid",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "SidoAgung.WebApi.Common.Model.ApiResponse\u00601[[Saga.Domain.Entities.Organizations.Branch, Saga.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "Saga.WebApi.Controllers.CommonController",
+    "Method": "GetMasterCity",
+    "RelativePath": "wongnormal/Common/GetMasterCity/{cityKey}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "cityKey",
+        "Type": "System.Guid",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "SidoAgung.WebApi.Common.Model.ApiResponse\u00601[[Saga.Domain.Entities.Organizations.City, Saga.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "Saga.WebApi.Controllers.CommonController",
+    "Method": "GetMasterCompany",
+    "RelativePath": "wongnormal/Common/GetMasterCompany/{companykey}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "companykey",
+        "Type": "System.Guid",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "SidoAgung.WebApi.Common.Model.ApiResponse\u00601[[Saga.Domain.Entities.Organizations.Company, Saga.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "Saga.WebApi.Controllers.CommonController",
+    "Method": "GetMasterCountry",
+    "RelativePath": "wongnormal/Common/GetMasterCountry/{countryKey}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "countryKey",
+        "Type": "System.Guid",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "SidoAgung.WebApi.Common.Model.ApiResponse\u00601[[Saga.Domain.Entities.Organizations.Country, Saga.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "Saga.WebApi.Controllers.CommonController",
+    "Method": "GetMasterEducation",
+    "RelativePath": "wongnormal/Common/GetMasterEducation/{educationkey}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "educationkey",
+        "Type": "System.Guid",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "SidoAgung.WebApi.Common.Model.ApiResponse\u00601[[Saga.Domain.Entities.Employees.Education, Saga.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "Saga.WebApi.Controllers.CommonController",
+    "Method": "GetMasterEthnic",
+    "RelativePath": "wongnormal/Common/GetMasterEthnic/{ethnickey}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "ethnickey",
+        "Type": "System.Guid",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "SidoAgung.WebApi.Common.Model.ApiResponse\u00601[[Saga.Domain.Entities.Employees.Ethnic, Saga.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "Saga.WebApi.Controllers.CommonController",
+    "Method": "GetMasterGrade",
+    "RelativePath": "wongnormal/Common/GetMasterGrade/{gradekey}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "gradekey",
+        "Type": "System.Guid",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "SidoAgung.WebApi.Common.Model.ApiResponse\u00601[[Saga.Domain.Entities.Organizations.Grade, Saga.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "Saga.WebApi.Controllers.CommonController",
+    "Method": "GetMasterLeave",
+    "RelativePath": "wongnormal/Common/GetMasterLeave/{companyKey}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "companyKey",
+        "Type": "System.Guid",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "SidoAgung.WebApi.Common.Model.ApiResponse\u00601[[System.Collections.Generic.List\u00601[[Saga.Domain.Entities.Attendance.Leave, Saga.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "Saga.WebApi.Controllers.CommonController",
+    "Method": "GetMasterNationality",
+    "RelativePath": "wongnormal/Common/GetMasterNationality/{nationalitykey}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "nationalitykey",
+        "Type": "System.Guid",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "SidoAgung.WebApi.Common.Model.ApiResponse\u00601[[Saga.Domain.Entities.Employees.Nationality, Saga.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "Saga.WebApi.Controllers.CommonController",
+    "Method": "GetMasterOrganization",
+    "RelativePath": "wongnormal/Common/GetMasterOrganization/{organizationkey}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "organizationkey",
+        "Type": "System.Guid",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "SidoAgung.WebApi.Common.Model.ApiResponse\u00601[[Saga.Domain.Entities.Organizations.Organization, Saga.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "Saga.WebApi.Controllers.CommonController",
+    "Method": "GetMasterPosition",
+    "RelativePath": "wongnormal/Common/GetMasterPosition/{positionkey}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "positionkey",
+        "Type": "System.Guid",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "SidoAgung.WebApi.Common.Model.ApiResponse\u00601[[Saga.Domain.Entities.Organizations.Position, Saga.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "Saga.WebApi.Controllers.CommonController",
+    "Method": "GetMasterProvince",
+    "RelativePath": "wongnormal/Common/GetMasterProvince/{provinceKey}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "provinceKey",
+        "Type": "System.Guid",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "SidoAgung.WebApi.Common.Model.ApiResponse\u00601[[Saga.Domain.Entities.Organizations.Province, Saga.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "Saga.WebApi.Controllers.CommonController",
+    "Method": "GetMasterReligion",
+    "RelativePath": "wongnormal/Common/GetMasterReligion/{religionkey}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "religionkey",
+        "Type": "System.Guid",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "SidoAgung.WebApi.Common.Model.ApiResponse\u00601[[Saga.Domain.Entities.Employees.Religion, Saga.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "Saga.WebApi.Controllers.CommonController",
+    "Method": "GetMasterTitle",
+    "RelativePath": "wongnormal/Common/GetMasterTitle/{titlekey}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "titlekey",
+        "Type": "System.Guid",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "SidoAgung.WebApi.Common.Model.ApiResponse\u00601[[Saga.Domain.Entities.Organizations.Title, Saga.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "Saga.WebApi.Controllers.EmployeeController",
+    "Method": "GetEmployee",
+    "RelativePath": "wongnormal/Employee/GetEmployee/{employeekey}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "employeekey",
+        "Type": "System.Guid",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "SidoAgung.WebApi.Common.Model.ApiResponse\u00601[[Saga.Domain.Entities.Employees.Employee, Saga.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "Saga.WebApi.Controllers.EmployeeController",
+    "Method": "GetEmployeeAttendance",
+    "RelativePath": "wongnormal/Employee/GetEmployeeAttendance/{employeeKey}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "employeeKey",
+        "Type": "System.Guid",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Saga.WebApi.Controllers.EmployeeController",
+    "Method": "GetEmployeePersonal",
+    "RelativePath": "wongnormal/Employee/GetEmployeePersonal/{employeeKey}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "employeeKey",
+        "Type": "System.Guid",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Saga.WebApi.Controllers.EmployeeController",
+    "Method": "GetListEmployeeEducations",
+    "RelativePath": "wongnormal/Employee/GetListEmployeeEducations/{employeeKey}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "employeeKey",
+        "Type": "System.Guid",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Saga.WebApi.Controllers.EmployeeController",
+    "Method": "GetListEmployeeExperiences",
+    "RelativePath": "wongnormal/Employee/GetListEmployeeExperiences/{employeeKey}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "employeeKey",
+        "Type": "System.Guid",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Saga.WebApi.Controllers.EmployeeController",
+    "Method": "GetListEmployeeFamilys",
+    "RelativePath": "wongnormal/Employee/GetListEmployeeFamilys/{employeeKey}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "employeeKey",
+        "Type": "System.Guid",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Saga.WebApi.Controllers.EmployeeController",
+    "Method": "GetListEmployeeHobbys",
+    "RelativePath": "wongnormal/Employee/GetListEmployeeHobbys/{employeeKey}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "employeeKey",
+        "Type": "System.Guid",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Saga.WebApi.Controllers.EmployeeController",
+    "Method": "GetListEmployeeLanguages",
+    "RelativePath": "wongnormal/Employee/GetListEmployeeLanguages/{employeeKey}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "employeeKey",
+        "Type": "System.Guid",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Saga.WebApi.Controllers.EmployeeController",
+    "Method": "GetListEmployeeSkills",
+    "RelativePath": "wongnormal/Employee/GetListEmployeeSkills/{employeeKey}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "employeeKey",
+        "Type": "System.Guid",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Saga.WebApi.Controllers.EmployeeController",
+    "Method": "GetListEmployeeTeam",
+    "RelativePath": "wongnormal/Employee/GetListEmployeeTeam/{employeeKey}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "employeeKey",
+        "Type": "System.Guid",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Saga.WebApi.Controllers.EmployeeController",
+    "Method": "GetLiveEmployeeTeam",
+    "RelativePath": "wongnormal/Employee/GetLiveEmployeeTeam/{employeeKey}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "employeeKey",
+        "Type": "System.Guid",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Saga.WebApi.Controllers.ExportController",
+    "Method": "ExportAttendanceExcel",
+    "RelativePath": "wongnormal/Export/ExportAttendanceExcel/export-excel",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "Saga.WebApi.Common.Model.ExportRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Saga.WebApi.Controllers.ExportController",
+    "Method": "ExportAttendancePdf",
+    "RelativePath": "wongnormal/Export/ExportAttendancePdf/export-pdf",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "Saga.WebApi.Common.Model.ExportRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Saga.WebApi.Controllers.ExportController",
+    "Method": "ExportEarlyOutPermitsExcel",
+    "RelativePath": "wongnormal/Export/ExportEarlyOutPermitsExcel/export-earlyoutpermits-excel",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "Saga.WebApi.Common.Model.ExportRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Saga.WebApi.Controllers.ExportController",
+    "Method": "ExportEarlyOutPermitsPdf",
+    "RelativePath": "wongnormal/Export/ExportEarlyOutPermitsPdf/export-earlyoutpermits-pdf",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "Saga.WebApi.Common.Model.ExportRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Saga.WebApi.Controllers.ExportController",
+    "Method": "ExportEmployeeTeamExcel",
+    "RelativePath": "wongnormal/Export/ExportEmployeeTeamExcel/export-team-excel",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "Saga.WebApi.Common.Model.ExportRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Saga.WebApi.Controllers.ExportController",
+    "Method": "ExportEmployeeTeamPdf",
+    "RelativePath": "wongnormal/Export/ExportEmployeeTeamPdf/export-team-pdf",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "Saga.WebApi.Common.Model.ExportRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Saga.WebApi.Controllers.ExportController",
+    "Method": "ExportLatePermitsExcel",
+    "RelativePath": "wongnormal/Export/ExportLatePermitsExcel/export-latepermits-excel",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "Saga.WebApi.Common.Model.ExportRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Saga.WebApi.Controllers.ExportController",
+    "Method": "ExportLatePermitsPdf",
+    "RelativePath": "wongnormal/Export/ExportLatePermitsPdf/export-latepermits-pdf",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "Saga.WebApi.Common.Model.ExportRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Saga.WebApi.Controllers.ExportController",
+    "Method": "ExportLeavesExcel",
+    "RelativePath": "wongnormal/Export/ExportLeavesExcel/export-leaves-excel",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "Saga.WebApi.Common.Model.ExportRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Saga.WebApi.Controllers.ExportController",
+    "Method": "ExportLeavesPdf",
+    "RelativePath": "wongnormal/Export/ExportLeavesPdf/export-leaves-pdf",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "Saga.WebApi.Common.Model.ExportRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Saga.WebApi.Controllers.ExportController",
+    "Method": "ExportOutPermitsExcel",
+    "RelativePath": "wongnormal/Export/ExportOutPermitsExcel/export-outpermits-excel",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "Saga.WebApi.Common.Model.ExportRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Saga.WebApi.Controllers.ExportController",
+    "Method": "ExportOutPermitsPdf",
+    "RelativePath": "wongnormal/Export/ExportOutPermitsPdf/export-outpermits-pdf",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "Saga.WebApi.Common.Model.ExportRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Saga.WebApi.Controllers.ExportController",
+    "Method": "ExportOvertimeExcel",
+    "RelativePath": "wongnormal/Export/ExportOvertimeExcel/export-overtime-excel",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "Saga.WebApi.Common.Model.ExportRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Saga.WebApi.Controllers.ExportController",
+    "Method": "ExportOvertimePdf",
+    "RelativePath": "wongnormal/Export/ExportOvertimePdf/export-overtime-pdf",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "Saga.WebApi.Common.Model.ExportRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "GpsController",
+    "Method": "BroadcastLocation",
+    "RelativePath": "wongnormal/Gps/BroadcastLocation/broadcast",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "location",
+        "Type": "LocationDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Saga.WebApi.Controllers.PayrollController",
+    "Method": "GetEmployeePayroll",
+    "RelativePath": "wongnormal/Payroll/GetEmployeePayroll/{employeeKey}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "employeeKey",
+        "Type": "System.Guid",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  }
+]
